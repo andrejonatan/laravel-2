@@ -13,11 +13,12 @@ class StaffSeeder extends Seeder
                 [
                     'nip' => fake()->unique()->numerify('###'),
                     'name' => uniqid('nama_'),
+                    'gender' => fake()->randomElement(['L', 'P']),
                     'alamat' => uniqid('alamat_'),
                     'email' => uniqid() . '@gmail.com',
-                    'foto' => '',
+                    'foto' => 'profile.jpg',
                     'created_at' => new \DateTime,
-                    'updated_at' => null,
+                    'updated_at' => new \DateTime,
                 ]
             );
         }
